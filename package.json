@@ -1,0 +1,25 @@
+{
+  "name": "motion-studio-clone",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:portable": "vite build --config vite.config.portable.js",
+    "preview": "vite preview --port 4173 --strictPort"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "lucide-react": "^1.80.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@vitejs/plugin-react": "^5.0.4",
+    "tailwindcss": "^4.1.14",
+    "vite": "^7.1.9",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
